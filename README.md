@@ -105,7 +105,7 @@ public class Jason {
 <h3 align="left">DevOps, Cloud & Infra:</h3>
 <p align="left">
   <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/></a>
-  <a href="https://aws.amazon.com/" target="_blank"><img src="https://cdn.simpleicons.org/amazonwebservices/white" width="40" height="40" alt="AWS"/></a>
+  <a href="https://aws.amazon.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-plain.svg" width="40" height="40" alt="AWS"/></a>
   <a href="https://cloud.google.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" width="40" height="40" alt="Google Cloud Platform"/></a>
   <a href="https://azure.microsoft.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="40" height="40" alt="Azure"/></a>
   <a href="https://www.terraform.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" width="40" height="40" alt="Terraform"/></a>
@@ -122,7 +122,7 @@ public class Jason {
   <a href="https://www.arduino.cc/" target="_blank"><img src="https://cdn.simpleicons.org/arduino/white" width="40" height="40" alt="Arduino"/></a>
   <a href="https://www.espressif.com/en/products/socs/esp32" target="_blank"><img src="https://cdn.simpleicons.org/espressif/white" width="40" height="40" alt="ESP32"/></a>
   <a href="https://platformio.org/" target="_blank"><img src="https://cdn.simpleicons.org/platformio/white" width="40" height="40" alt="PlatformIO"/></a>
-  <a href="https://blynk.io/" target="_blank"><img src="https://cdn.simpleicons.org/blynk/white" width="40" height="40" alt="Blynk"/></a>
+  <a href="https://blynk.io/" target="_blank"><img src="https://raw.githubusercontent.com/bit-loi/bit-loi/main/img/blynk.png" width="40" height="40" alt="Blynk"/></a>
 </p>
 
 <h3 align="left">Machine Learning & AI:</h3>
