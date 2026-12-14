@@ -63,7 +63,7 @@ public class Jason {
   <a href="https://isocpp.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++"/></a>
   <a href="https://www.w3schools.com/c/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40" alt="C"/></a>
   <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="40" height="40" alt="C#"/></a>
-  <a href="https://www.rust-lang.org/" target="_blank"><img src="https://cdn.simpleicons.org/rust/white" width="40" height="40" alt="Rust"/></a>
+  <a href="https://www.rust-lang.org/" target="_blank"><img src="https://cdn.simpleicons.org/rust/DEA584" width="40" height="40" alt="Rust"/></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/></a>
   <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript"/></a>
   <a href="https://soliditylang.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/solidity/solidity-original.svg" width="40" height="40" alt="Solidity"/></a>
@@ -83,7 +83,7 @@ public class Jason {
   <a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI"/></a>
   <a href="https://flask.palletsprojects.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="40" height="40" alt="Flask"/></a>
   <a href="https://www.postman.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" width="40" height="40" alt="Postman"/></a>
-  <a href="https://swagger.io/tools/swagger-ui/" target="_blank"><img src="https://cdn.simpleicons.org/swagger/white" width="40" height="40" alt="Swagger UI"/></a>
+  <a href="https://swagger.io/tools/swagger-ui/" target="_blank"><img src="https://cdn.simpleicons.org/swagger/85EA2D" width="40" height="40" alt="Swagger UI"/></a>
 </p>
 
 <h3 align="left">Blockchain & Web3:</h3>
@@ -110,19 +110,19 @@ public class Jason {
   <a href="https://cloud.google.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" width="40" height="40" alt="Google Cloud Platform"/></a>
   <a href="https://azure.microsoft.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="40" height="40" alt="Azure"/></a>
   <a href="https://www.terraform.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" width="40" height="40" alt="Terraform"/></a>
-  <a href="https://opentofu.org/" target="_blank"><img src="https://cdn.simpleicons.org/opentofu/white" width="40" height="40" alt="OpenTofu"/></a>
+  <a href="https://opentofu.org/" target="_blank"><img src="https://cdn.simpleicons.org/opentofu/FFDA18" width="40" height="40" alt="OpenTofu"/></a>
   <a href="https://www.nginx.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" width="40" height="40" alt="Nginx"/></a>
   <a href="https://git-scm.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40" alt="Git"/></a>
   <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40" alt="Linux"/></a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" width="40" height="40" alt="Bash"/></a>
+  <a href="https://www.gnu.org/software/bash/" target="_blank"><img src="https://cdn.simpleicons.org/gnubash/4EAA25" width="40" height="40" alt="Bash"/></a>
   <a href="https://www.cisco.com/" target="_blank"><img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="40" height="40" alt="Cisco"/></a>
 </p>
 
 <h3 align="left">Embedded Systems & IoT:</h3>
 <p align="left">
-  <a href="https://www.arduino.cc/" target="_blank"><img src="https://cdn.simpleicons.org/arduino/white" width="40" height="40" alt="Arduino"/></a>
-  <a href="https://www.espressif.com/en/products/socs/esp32" target="_blank"><img src="https://cdn.simpleicons.org/espressif/white" width="40" height="40" alt="ESP32"/></a>
-  <a href="https://platformio.org/" target="_blank"><img src="https://cdn.simpleicons.org/platformio/white" width="40" height="40" alt="PlatformIO"/></a>
+  <a href="https://www.arduino.cc/" target="_blank"><img src="https://cdn.simpleicons.org/arduino/00878F" width="40" height="40" alt="Arduino"/></a>
+  <a href="https://www.espressif.com/en/products/socs/esp32" target="_blank"><img src="https://cdn.simpleicons.org/espressif/E7352C" width="40" height="40" alt="ESP32"/></a>
+  <a href="https://platformio.org/" target="_blank"><img src="https://cdn.simpleicons.org/platformio/F5822A" width="40" height="40" alt="PlatformIO"/></a>
   <a href="https://blynk.io/" target="_blank"><img src="https://raw.githubusercontent.com/bit-loi/bit-loi/main/img/blynk.png" width="40" height="40" alt="Blynk"/></a>
 </p>
 
