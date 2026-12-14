@@ -122,7 +122,7 @@ public class Jason {
   <a href="https://www.arduino.cc/" target="_blank"><img src="https://cdn.simpleicons.org/arduino/white" width="40" height="40" alt="Arduino"/></a>
   <a href="https://www.espressif.com/en/products/socs/esp32" target="_blank"><img src="https://cdn.simpleicons.org/espressif/white" width="40" height="40" alt="ESP32"/></a>
   <a href="https://platformio.org/" target="_blank"><img src="https://cdn.simpleicons.org/platformio/white" width="40" height="40" alt="PlatformIO"/></a>
-  <a href="https://blynk.io/" target="_blank"><img src="https://raw.githubusercontent.com/bit-loi/bit-loi/main/blynk.png" width="40" height="40" alt="Blynk"/></a>
+  <a href="https://blynk.io/" target="_blank"><img src="https://raw.githubusercontent.com/bit-loi/bit-loi/main/img/blynk.png" width="40" height="40" alt="Blynk"/></a>
 </p>
 
 <h3 align="left">Machine Learning & AI:</h3>
