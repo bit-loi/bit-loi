@@ -20,7 +20,7 @@
 public class Jason {
     String university  = "BINUS University";
     String location    = "Jakarta, Indonesia";
-    String[] interests = {"ML/AI", "Full-Stack", "Blockchain", "Competitive Tech"};
+    String[] interests = {"ML/AI", "Software Engineering", "Cloud & DevOps", "Embedded Systems", "Competitive Tech"};
     String currently   = "Building cool things & competing harder";
     String motto       = "Adapt. Absorb. Execute.";
 }
@@ -47,7 +47,9 @@ public class Jason {
 | Top 25% | Garuda Hacks 7.0 | 2026 |
 | Top 6 | Compsphere KAI Hackathon | 2025 |
 | Top 15 | Selected Project, Binus Computer Science Festival 2026 | 2026 |
+| Top 30 | Business Idea Competition | 2026 | 
 | Top 50 | Finalist MAPID WebGIS Competition 2026 - Maps That Think: Mass Transportation Edition | 2026 | 
+| Semifinalist | GDGDoc ITB STACK Hackathon | 2026 |
 | Appreciation Award | Binus Appreciation Day 2026 Awards For 1st & 3rd ICP HUB Hackathon | 2026 |
 | Innovation Award | BRICS Industrial Innovation Contest — Artificial Intelligence Track | 2026 |
 | Participant | ICPC Asia Jakarta Regional | 2025 |
